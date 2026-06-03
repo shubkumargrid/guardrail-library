@@ -1,0 +1,107 @@
+{
+  "groups": [
+    {
+      "name": "forge.guardrail",
+      "type": "com.gridynamics.forge.guardrail.config.GuardrailProperties",
+      "sourceType": "com.gridynamics.forge.guardrail.config.GuardrailProperties"
+    },
+    {
+      "name": "forge.guardrail.bias",
+      "type": "com.gridynamics.forge.guardrail.config.GuardrailProperties$BiasProperties",
+      "sourceType": "com.gridynamics.forge.guardrail.config.GuardrailProperties",
+      "sourceMethod": "getBias()"
+    },
+    {
+      "name": "forge.guardrail.injection",
+      "type": "com.gridynamics.forge.guardrail.config.GuardrailProperties$InjectionProperties",
+      "sourceType": "com.gridynamics.forge.guardrail.config.GuardrailProperties",
+      "sourceMethod": "getInjection()"
+    },
+    {
+      "name": "forge.guardrail.output",
+      "type": "com.gridynamics.forge.guardrail.config.GuardrailProperties$OutputProperties",
+      "sourceType": "com.gridynamics.forge.guardrail.config.GuardrailProperties",
+      "sourceMethod": "getOutput()"
+    },
+    {
+      "name": "forge.guardrail.pii",
+      "type": "com.gridynamics.forge.guardrail.config.GuardrailProperties$PiiProperties",
+      "sourceType": "com.gridynamics.forge.guardrail.config.GuardrailProperties",
+      "sourceMethod": "getPii()"
+    },
+    {
+      "name": "forge.guardrail.toxicity",
+      "type": "com.gridynamics.forge.guardrail.config.GuardrailProperties$ToxicityProperties",
+      "sourceType": "com.gridynamics.forge.guardrail.config.GuardrailProperties",
+      "sourceMethod": "getToxicity()"
+    }
+  ],
+  "properties": [
+    {
+      "name": "forge.guardrail.bias.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.gridynamics.forge.guardrail.config.GuardrailProperties$BiasProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "forge.guardrail.bias.extra-terms",
+      "type": "java.util.List<java.lang.String>",
+      "sourceType": "com.gridynamics.forge.guardrail.config.GuardrailProperties$BiasProperties"
+    },
+    {
+      "name": "forge.guardrail.fallback-confidence-threshold",
+      "type": "java.lang.Double",
+      "sourceType": "com.gridynamics.forge.guardrail.config.GuardrailProperties",
+      "defaultValue": 0.7
+    },
+    {
+      "name": "forge.guardrail.injection.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.gridynamics.forge.guardrail.config.GuardrailProperties$InjectionProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "forge.guardrail.max-prompt-length",
+      "type": "java.lang.Integer",
+      "sourceType": "com.gridynamics.forge.guardrail.config.GuardrailProperties",
+      "defaultValue": 8000
+    },
+    {
+      "name": "forge.guardrail.output.check-pii-leakage",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.gridynamics.forge.guardrail.config.GuardrailProperties$OutputProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "forge.guardrail.output.check-system-leak",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.gridynamics.forge.guardrail.config.GuardrailProperties$OutputProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "forge.guardrail.output.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.gridynamics.forge.guardrail.config.GuardrailProperties$OutputProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "forge.guardrail.pii.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.gridynamics.forge.guardrail.config.GuardrailProperties$PiiProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "forge.guardrail.toxicity.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.gridynamics.forge.guardrail.config.GuardrailProperties$ToxicityProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "forge.guardrail.toxicity.hard-block",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.gridynamics.forge.guardrail.config.GuardrailProperties$ToxicityProperties",
+      "defaultValue": false
+    }
+  ],
+  "hints": []
+}
